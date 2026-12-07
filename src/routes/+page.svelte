@@ -1,7 +1,7 @@
 <script lang="ts">
     import { page } from "$app/state";
-    import { STATUS_CODES } from "$lib/codes";
-    import { baseUrl, description, siteName } from "$lib/config";
+    import { STATUS_CODES } from "#lib/codes.ts";
+    import { baseUrl, description, siteName } from "#lib/config.ts";
 </script>
 
 <svelte:head>

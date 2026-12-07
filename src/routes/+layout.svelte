@@ -23,7 +23,7 @@
         <p>
             Hand-crafted by <a href="https://lemonyte.com">Lemonyte</a> using
             <a href="https://svelte.dev">SvelteKit</a>,
-            <a href="https://pages.dev">Cloudflare</a>, and a keyboard
+            <a href="https://workers.cloudflare.com">Cloudflare</a>, and a keyboard
         </p>
         <p><a href="https://github.com/lemonyte/http-waifus">Open-source</a> and privacy-respecting</p>
     </footer>

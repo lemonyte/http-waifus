@@ -1,7 +1,7 @@
 <script lang="ts">
     import { page } from "$app/state";
-    import { STATUS_CODES } from "$lib/codes";
-    import { baseUrl, siteName } from "$lib/config";
+    import { STATUS_CODES } from "#lib/codes.ts";
+    import { baseUrl, siteName } from "#lib/config.ts";
 
     const { data } = $props();
     const { code } = $derived(data);
